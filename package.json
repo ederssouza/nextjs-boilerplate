@@ -53,7 +53,7 @@
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "jest-styled-components": "^7.4.0",
+    "jest-styled-components": "^7.4.1",
     "lint-staged": "^16.2.7",
     "plop": "^4.0.5",
     "prettier": "3.9.9",
